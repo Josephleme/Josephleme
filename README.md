@@ -1,29 +1,29 @@
-# AI-Driven Economist & Data Analyst 👋
+# AI-Driven Economist & Data Analyst 
 
-## 🚀 About Me
+## About Me
 I am an **Economist** specializing in the intersection of data analytics, cloud computing, and AI automation. I bridge the gap between traditional economic theory and cutting-edge data engineering to transform complex datasets into actionable, automated insights. 
 
 From designing robust field data workflows to deploying agentic AI frameworks and scaling data pipelines in the cloud, I build end-to-end solutions that drive strategic decision-making.
 
-## 🛠️ Tech Stack & Tooling
+## Tech Stack & Tooling
 
-### 📊 Data Analytics & Business Intelligence
+### Data Analytics & Business Intelligence
 ![Python](https://shields.io)
 ![SQL](https://shields.io)
 ![Excel](https://shields.io)
 ![Looker Studio](https://shields.io)
 
-### 🤖 AI Automation & Cloud Infrastructure
+### AI Automation & Cloud Infrastructure
 ![Azure](https://shields.io)
 ![Agentic AI](https://shields.io)
 ![Prompt Engineering](https://shields.io)
 
-### 📝 Field Data & Collection
+### Field Data & Collection
 ![KoboToolbox](https://shields.io)
 
 ---
 
-## 🎓 Certifications & Key Training
+## Certifications & Key Training
 
 *   **Microsoft Certified: Azure Fundamentals (AZ-900)** 
     *   *Focus:* Cloud concepts, Azure architecture, services, and management/governance.
