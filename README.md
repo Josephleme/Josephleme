@@ -8,18 +8,18 @@ From designing robust field data workflows to deploying agentic AI frameworks an
 ## Tech Stack & Tooling
 
 ### Data Analytics & Business Intelligence
-![Python](https://shields.io)
-![SQL](https://shields.io)
-![Excel](https://shields.io)
-![Looker Studio](https://shields.io)
+Python.
+SQL.
+Excel.
+Looker Studio.
 
 ### AI Automation & Cloud Infrastructure
-![Azure](https://shields.io)
-![Agentic AI](https://shields.io)
-![Prompt Engineering](https://shields.io)
+Azure.
+Agentic AI.
+Prompt Engineering.
 
 ### Field Data & Collection
-![KoboToolbox](https://shields.io)
+KoboToolbox.
 
 ---
 
